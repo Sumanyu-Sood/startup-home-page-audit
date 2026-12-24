@@ -27,6 +27,8 @@ On 42 of the 178 pages, the strongest thing the company had was already on the s
 | [The deep tech website problem: brilliant hardware, described as a feeling](https://sumanyu-sood.github.io/startup-home-page-audit/deep-tech-website/) | Sector audit: deep tech, hardware and energy |
 | [How to build an investor-ready website: the ten-second guide](https://sumanyu-sood.github.io/startup-home-page-audit/investor-ready-website/) | The full guide |
 | [Startup website examples: five home pages, and the decision behind each one](https://sumanyu-sood.github.io/startup-home-page-audit/startup-website-examples/) | Before and after |
+| [Website before fundraising: the checklist to run before you send the link](https://sumanyu-sood.github.io/startup-home-page-audit/website-before-fundraising/) | Checklist |
+| [How much does a startup website cost? Count the hours, not just the invoice](https://sumanyu-sood.github.io/startup-home-page-audit/startup-website-cost/) | Cost guide |
 
 ## The data
 
